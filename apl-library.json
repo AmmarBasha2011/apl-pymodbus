@@ -1,0 +1,18 @@
+{
+  "name": "pymodbus",
+  "version": "1.0.0",
+  "title": "مكتبة pymodbus للغة APL",
+  "description": "بروتوكول Modbus. كلمات عربية للغة APL تلف حزمة pymodbus.",
+  "entry": "pymodbus_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pymodbus"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pymodbus"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pymodbus"
+}
